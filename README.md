@@ -1,4 +1,4 @@
-# YouTube Video and Shorts Speed adjuster
+# YouTube Video and Shorts Speed Adjuster
 
 유튜브 일반 영상과 쇼츠의 속도를 각각 0.25배부터 4배까지 조절합니다. 한국어와 영어를 지원합니다.
 
@@ -14,10 +14,10 @@ Set independent playback speeds for YouTube videos and Shorts. Keep your last sp
 - Shift + period — faster (+0.25×)
 - Alt + 0 — reset to 1×
 
-## v1.5.0
+## v1.6.0
 
-설정 화면과 배속 패널의 표시 언어를 함께 변경할 수 있습니다. × 버튼으로 패널만 닫을 수 있습니다.
+한국어 브라우저에서는 한국어로, 그 외에는 영어로 표시됩니다. 전체화면 슬라이더와 1배속 초기화 버튼을 지원합니다.
 
-Switch the popup and player controls between Korean and English. Close the speed panel while keeping the controls accessible.
+Korean browsers use Korean. Other browsers use English. Move the pointer in full screen to show the slider or use the reset arrow to return to 1×.
 
 ![Playback settings](popup.png)
